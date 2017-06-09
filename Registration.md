@@ -1,6 +1,6 @@
 /** TODO: Upload annotated screenshots to new repository folder or other external service */
 
-# Registration
+
 In order to use our service, you must first register for an account. There are two ways to access the registration form.
 ## Landing Page
 To access the registration form from the landing page, simply click the button labeled "Try it today".
