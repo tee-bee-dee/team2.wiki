@@ -1,3 +1,4 @@
+/** TODO: Upload annotated screenshots to new repository folder or other external service */
 
 # Registration
 In order to use our service, you must first register for an account. There are two ways to access the registration form.
@@ -9,6 +10,3 @@ If you are on the log in page, you can access the registration form by clicking 
 On the registration form, enter your company's name, your first and last name, your email address, your phone number, and a password for your account. After that is completed, click the button labeled "Sign Up".
 
 Congrats! You've successfully registered and created an account.
-
-//TODO: Upload annotated screenshots to repository
-
