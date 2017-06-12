@@ -1,6 +1,3 @@
-/** TODO: Upload annotated screenshots to new repository folder or other external service */
-
-
 In order to use our service, you must first register for a business account. There are two ways to access the registration form.
 ## Landing Page 
 To access the form from the Landing page, clicke the button labeled "Try it today".  
