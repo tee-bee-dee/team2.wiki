@@ -3,11 +3,13 @@
 
 In order to use our service, you must first register for a business account. There are two ways to access the registration form.
 ## Landing Page 
-![asdf](http://i.imgur.com/1TvHDXG.jpg)
-To access the form from the Landing page, clicke the button labeled "Try it today".
+To access the form from the Landing page, clicke the button labeled "Try it today".  
+[[https://github.com/tee-bee-dee/wiki-images/blob/master/register_landing.png?raw=true]]
 ## Log In Page
-If you are on the log in page, you can access the registration form by clicking "Register" in the upper right corner.
+If you are on the log in page, you can access the registration form by clicking "Register" in the upper right corner. 
+[[https://github.com/tee-bee-dee/wiki-images/blob/master/register_login.png?raw=true]]
 ## Creating your account
-On the registration form, enter your company's name, your first and last name, your email address, your phone number, and a password for your account. After that is completed, click the button labeled "Sign Up".
+On the registration form, enter your company's name, your first and last name, your email address, your phone number, and a password for your account. After that is completed, click the button labeled "Sign Up".  
+[[https://github.com/tee-bee-dee/wiki-images/blob/master/register_form.png?raw=true]]
 
 Congrats! You've successfully registered and created a business account.
