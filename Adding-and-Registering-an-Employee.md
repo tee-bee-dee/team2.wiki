@@ -11,7 +11,7 @@ Once you're on the employee page, click the "+" button in the button right.
 Next fill our the form with the employee's name, email, and phone number.  [[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/add_employee_form.png]]
 
 After completing this step, the employee will be added to your business, but will not be registered.
-[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/reg_employee_before.png]]
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/reg_employee_business_before.png]]
 
 ## Registering an Employee
 After adding the employee, an email will be sent to their inbox. If they do not receive an email inbox, they should check their spam folder.
@@ -24,7 +24,7 @@ The employee is then taken to their account screen.
 [[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/reg_employee_home.png]]
 
 On the business account, the employee will be moved from "Not Registered" to "Registered".
-[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/reg_employee_after.png]]
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/reg_employee_business_after.png]]
 
 
 
