@@ -14,7 +14,7 @@ After completing this step, the employee will be added to your business, but wil
 [[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/reg_employee_business_before.png]]
 
 ## Registering an Employee
-After adding the employee, an email will be sent to their inbox. If they do not receive an email inbox, they should check their spam folder.
+After adding the employee, an email will be sent to their inbox. If they do not receive an email in their inbox, they should check their spam folder.
 [[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/reg_employee_email.png]]
   
 The email will have a link. After clicking the link, the employee will be taken to a new page asking them to create a password for their account.  
