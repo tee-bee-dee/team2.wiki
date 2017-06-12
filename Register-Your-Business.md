@@ -2,9 +2,9 @@
 
 
 In order to use our service, you must first register for a business account. There are two ways to access the registration form.
-## Landing Page![](https://drive.google.com/file/d/0B-g9HazuI_IidW1SZ0JHS3RkbVk/view?usp=sharing)
-
-To access the registration form from the landing page, simply click the button labeled "Try it today".
+## Landing Page 
+![asdf](http://i.imgur.com/1TvHDXG.jpg)
+To access the form from the Landing page, clicke the button labeled "Try it today".
 ## Log In Page
 If you are on the log in page, you can access the registration form by clicking "Register" in the upper right corner.
 ## Creating your account
