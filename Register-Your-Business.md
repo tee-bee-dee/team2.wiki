@@ -4,7 +4,7 @@
 In order to use our service, you must first register for a business account. There are two ways to access the registration form.
 ## Landing Page 
 To access the form from the Landing page, clicke the button labeled "Try it today".  
-[[hhttps://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/register_landing.png]]
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/register_landing.png]]
 ## Log In Page
 If you are on the log in page, you can access the registration form by clicking "Register" in the upper right corner. 
 [[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/register_login.png]]
