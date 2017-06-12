@@ -10,6 +10,6 @@ If you are on the log in page, you can access the registration form by clicking 
 [[https://github.com/tee-bee-dee/wiki-images/blob/master/register_login.png?raw=true]]
 ## Creating your account
 On the registration form, enter your company's name, your first and last name, your email address, your phone number, and a password for your account. After that is completed, click the button labeled "Sign Up".  
-[[https://github.com/tee-bee-dee/wiki-images/blob/master/register_form.png?raw=true]]
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/register_form.png]]
 
 Congrats! You've successfully registered and created a business account.
