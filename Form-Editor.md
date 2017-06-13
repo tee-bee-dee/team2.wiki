@@ -7,8 +7,12 @@ From the interface, users can select elements for a customized form on the right
 
 Clicking on the form will show the added element in a list format in the order in which they selected the elements.
 
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/formEditor.png]]
+
 
 ## Categories
+
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/categories.png]]
 
 The different categories are 
 
@@ -27,6 +31,10 @@ The different categories are
 13. Text Area -- Text area, broader than a text field
 
 ## Edit Form Elements 
+
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/elementEditor.png]]
+
+
 By clicking on each element, users can specify and customize each form element input. At the top right of each
 form element there is are three options from left to right.
 
