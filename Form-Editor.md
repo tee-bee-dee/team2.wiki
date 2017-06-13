@@ -1,9 +1,12 @@
 # Form Editor/Creator
 
-To navigate to the form editor, click on the 3 horizontal lines to open the tool bar on the left side of the page.
+To navigate to the form editor, click on the 3 horizontal lines to open the Tool-Bar on the left side of the page.
 Select 'Form Editor', which will open the form creation page. 
 
 From the interface, users can select elements for a customized form on the right. 
+
+Clicking on the form will show the added element in a list format in the order in which they selected the elements.
+
 
 ## Categories
 
@@ -23,4 +26,15 @@ The different categories are
 12 Text Field -- Text field box
 13. Text Area -- Text area, broader than a text field
 
+## Edit Form Elements 
+By clicking on each element, users can specify and customize each form element input. At the top right of each
+form element there is are three options from left to right.
+
+* Edit
+* Copy 
+* Remove Element
+
+
 ### Save or Clear
+
+To save or clear the form, navigate to the bottom right.
