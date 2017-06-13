@@ -46,3 +46,5 @@ form element there is are three options from left to right.
 ### Save or Clear
 
 To save or clear the form, navigate to the bottom right.
+
+[[https://raw.githubusercontent.com/tee-bee-dee/wiki-images/master/saveClear.png]]
